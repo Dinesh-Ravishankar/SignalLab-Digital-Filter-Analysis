@@ -2,6 +2,8 @@
 
 SignalLab is a browser-based Applied Mathematics project that demonstrates a first-order digital IIR low-pass filter using a smart-greenhouse temperature-monitoring example. It combines a signal simulator, mathematical derivation workspace, response visualisations, stability analysis and local experiment management.
 
+**Live Web Application:** [https://waveanalyzer.netlify.app/](https://waveanalyzer.netlify.app/)
+
 ## Features
 
 - Load illustrative greenhouse, stable, isolated-spike or rapidly varying sample sequences.
@@ -12,7 +14,7 @@ SignalLab is a browser-based Applied Mathematics project that demonstrates a fir
 - Visualise the impulse response, step response and frequency magnitude response.
 - Inspect the real-axis pole relative to the unit circle.
 - Review basic descriptive signal statistics.
-- Save experiments in browser local storage and restore them later.
+- Save experiments in browser local storage, restore them later, and compare two saved configurations side-by-side.
 - Export filtered readings as CSV and experiment configuration as JSON.
 - Run automated tests for the mathematical engine.
 
