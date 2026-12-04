@@ -1,0 +1,7 @@
+{
+  "name": "Illustrative greenhouse temperature sequence",
+  "unit": "degC",
+  "sampling_interval": "1 minute (illustrative)",
+  "values": [25.0, 25.8, 24.7, 25.2, 27.0, 25.1, 25.3, 24.9, 25.4, 25.2, 25.0, 25.5],
+  "note": "Synthetic educational example. These values are not measurements from a physical greenhouse."
+}
